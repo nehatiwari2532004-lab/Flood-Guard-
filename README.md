@@ -261,9 +261,9 @@ Please consult the original dataset documentation and licensing terms before red
 
 **Competition:** Data Science Project Competition – Dec'26
 
-**Developed by:** [Neha Tiwari]
+**Developed by:** Neha Tiwari
 
-**Institution:** [Imarticus Learning]
+**Institution:** Imarticus Learning
 
 
 ---
