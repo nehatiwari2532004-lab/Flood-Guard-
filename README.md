@@ -181,7 +181,7 @@ FloodGuard-India/
 └── tests/
 ```
 
-Actual filenames and directory paths should match the files included in the repository.
+
 
 ## 📓 Running the Jupyter Notebook
 
@@ -199,11 +199,7 @@ The notebook requires the following input datasets:
 - District boundary KML/KMZ or GPKG.
 - Historical LGD Parquet file for the relevant historical-code analysis.
 
-Place the files in the paths specified in the notebook's configuration.
 
-**Important:** The original NetCDF files are not bundled in this repository. The historical LGD Parquet file must also be supplied for the corresponding analysis sections.
-
-The notebook was previously executed through cell 554 of 663. Restart and Run All on a system with at least 8 GB RAM is recommended.
 
 ## 📈 Current Project Status
 
@@ -253,7 +249,6 @@ The project uses datasets from:
 - Local Government Directory, Ministry of Panchayati Raj.
 - Supplied district boundary and geographical reference data.
 
-Please consult the original dataset documentation and licensing terms before redistributing source datasets.
 
 ## 👩‍💻 Author and Project Information
 
