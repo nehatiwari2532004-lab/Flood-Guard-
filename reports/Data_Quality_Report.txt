@@ -1,0 +1,11 @@
+DATA QUALITY REPORT (checked from FloodGuard_ML_Development_Dataset)
+- 1,084,171 district-day rows; 377 districts; no duplicate district/state/date rows; no code 999.
+- PU_Label: 15,598 known positives; all others unlabelled. Identical to Flood_Event_Within_Next_7D.
+- Gap: no rows February-December 2019. Data starts 31 Jan 2015 (antecedent warm-up).
+- The supplied text evaluation report (717,355 training rows; 50.0% top-10% recall) does NOT match the saved model.
+  The metrics CSV and the rescoring in ML_Evaluation_Report.txt do (812,352 rows; 43.3%).
+- Model saved with scikit-learn 1.7.2 (the old report says 1.8.0); requirements pin 1.7.2.
+- Inventory: 6,876 unique events.
+- App boundaries: 733 polygons (EPSG:4326, 1 duplicate district code). 331 match a model district by code;
+  other polygons are grey, and some of the 377 model districts are not drawn.
+- Boundary file spells Arunachal Pradesh as "Arunanchal Pradesh"; codes still match.

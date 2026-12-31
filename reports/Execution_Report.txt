@@ -1,0 +1,13 @@
+EXECUTION AND ERROR AUDIT REPORT
+NOTEBOOK
+- All 663 cells executed on the supplied data with no cell errors (646 executed; the rest are empty).
+- Run in TWO sessions because of a 5-minute command limit: cells 0-546, then 547-662 with saved variables restored.
+  It was not one uninterrupted Restart & Run All. Swap space was needed on a 4 GB machine.
+- Two optional satellite listing cells (643, 644) could not reach the internet; the notebook caught this and continued.
+- Fixes: cell 458 (7 names never assigned); 475 (stale table); 479 (2 tables never assigned);
+  486 (table built only in a later cell); setup cell for file discovery, KML->KMZ and original notebook name.
+- The setup cell's final KML/notebook-name additions were tested on their own, after the full run.
+- Running without errors does not verify the scientific correctness of every cell or hardcoded audit value.
+APP
+- All seven pages load in Streamlit AppTest with real boundaries and flood files; Kerala map filter matched 14/14.
+- Not tested: real browser, mobile layout, file-upload widgets. Not deployed.
